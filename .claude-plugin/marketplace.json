@@ -1,0 +1,15 @@
+{
+  "name": "kor1b-claude-marketplace",
+  "owner": { "name": "Illia Rybas" },
+  "description": "Personal Claude Code plugins by kor1b",
+  "plugins": [
+    {
+      "name": "chat-topic-notifier",
+      "source": {
+        "source": "github",
+        "repo": "kor1b/claude-chat-topic-notifier"
+      },
+      "description": "Auto-generates chat topic via background `claude -p` and shows macOS notifications labelled with that topic"
+    }
+  ]
+}
